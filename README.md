@@ -1,5 +1,5 @@
-#RRAM-IMC-Aware CNN for Fashion Classification
-#패션 이미지 분류를 위한 RRAM-IMC 친화 CNN
+# RRAM-IMC-Aware CNN for Fashion Classification
+# 패션 이미지 분류를 위한 RRAM-IMC 친화 CNN
 
 
 ## 1. 개요
