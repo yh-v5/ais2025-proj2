@@ -1,0 +1,23 @@
+# Final head weights (1-bit, bipolar) for RRAM mapping
+# W_q = scale * sign(W_fp), scale = max |W_fp|
+shape: 2x4
+scale_weight: 0.60190839
+scale_input: 3.1365056
+scale_total: 1.887889
+
+# Full sign matrix (rows = outputs, cols = inputs 0..3)
+-1 -1 +1 -1
++1 -1 +1 -1
+
+# 2x2 tiles mapped to RRAM_2x2_unit instances:
+# A: rows 0-1, cols 0-1
+# B: rows 0-1, cols 2-3
+
+tile A:
+-1 -1
++1 -1
+
+tile B:
++1 -1
++1 -1
+

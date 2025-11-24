@@ -1,0 +1,25 @@
+data:
+  root: "./data/fashion"
+  val_ratio: 0.1
+  seed: 42
+
+training:
+  batch_size: 256
+  epochs: 50
+  lr: 0.001
+  patience: 5
+  min_delta: 0.0005
+  device: cuda
+
+qat:
+  epochs: 20
+  lr: 0.0005
+  weight_bits: 1        # 마지막 FC weight bit-width (고정)
+  input_bits: [32, 8, 4, 1]  # FC input activation bit-width sweep
+
+paths:
+  out_dir: "./models/fashion_runs"
+  results_path: "./results/fashion_quant_results.json"
+  log_path: "./results/fashion_quant.log"
+
+
